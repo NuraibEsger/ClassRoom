@@ -1,6 +1,5 @@
 package az.idtech.classroom.dao.repositories;
 
-import az.idtech.classroom.dao.entities.Course;
 import az.idtech.classroom.dao.entities.Student;
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
